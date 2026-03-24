@@ -1,0 +1,1 @@
+# TODO: Fix JSONDecodeError - COMPLETE\n\n- Updated load_contacts() to handle empty/invalid JSON files\n- Initialized contacts.json with {}\n- Fixed syntax errors\n- Application now runs successfully without crashes\n\nRun `python "Digital Contact Book.py"` to use the contact book.
